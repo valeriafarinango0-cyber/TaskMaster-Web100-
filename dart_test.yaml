@@ -1,0 +1,5 @@
+# Los tests de repositories comparten un único archivo SQLite físico
+# (taskmaster.db, vía sqflite_common_ffi). Correr los archivos de test en
+# paralelo (comportamiento por defecto) provoca carreras entre ellos
+# (un archivo borra/reabre la base mientras otro está insertando).
+concurrency: 1

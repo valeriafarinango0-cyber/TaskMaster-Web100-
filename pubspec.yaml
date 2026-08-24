@@ -1,0 +1,67 @@
+name: flutter_application_1
+description: "TaskMaster - Gestor de tareas y productividad"
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Persistencia local
+  sqflite: ^2.4.1
+  sqflite_common_ffi_web: ^1.1.2
+  path: ^1.9.0
+
+  # Seguridad
+  crypto: ^3.0.6
+
+  # Notificaciones
+  flutter_local_notifications: ^22.0.1
+  timezone: ^0.11.1
+
+  # Estadísticas
+  fl_chart: ^1.2.0
+
+  # Foto de perfil
+  image_picker: ^1.0.7
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  sqflite_common_ffi: ^2.4.2
+
+  # Generador del ícono de la aplicación
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/taskmaster_logo.png
+
+# =========================================================
+# ÍCONO DE LA APLICACIÓN
+# =========================================================
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+
+  image_path: "assets/images/taskmaster_logo.png"
+
+  min_sdk_android: 26
+
+  adaptive_icon_background: "#101827"
+  adaptive_icon_foreground: "assets/images/taskmaster_logo.png"
+
+  remove_alpha_ios: true
